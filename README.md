@@ -1,13 +1,6 @@
-## Hi there 👋
-
-I'm famsz — freelancer & builder, learning to code.
-
-- 🔭 Working on: Airdrop Check-in Tracker (OpenRoot) & bug bounty research
-- 🌱 Learning: Web development, then Python
-- 📫 Telegram: [@zfamsz](https://t.me/zfamsz)
-
-## Projects
-
-- [Airdrop Check-in Tracker](https://github.com/OpenRootdev/airdrop-checkin-tracker) — Daily check-in tracker for 25 airdrop projects, with streaks and progress (OpenRoot)
-- RugRadar — Token safety checker on Anna AI (@zfamsz/rugradar): paste a token address, get live DexScreener data plus an AI risk score (submitted for review)
-- [Idle Life Simulator](https://github.com/zfamsz/idle-life-simulator) — Web idle life-sim game (ID/EN). [Play it live](https://zfamsz.github.io/idle-life-simulator/)
+<img src="./assets/top.svg" width="100%" height="20" align="left">
+<a href="https://t.me/zfamsz">
+  <img src="./assets/link-telegram.svg" alt="visit my Telegram" width="100" height="18" align="left">
+</a>
+<img src="data:null;," width="100%" height="0" align="left" alt="">
+<img src="./assets/main-dark.svg" alt="I'm famsz. Freelancer &amp; builder, learning to code." width="100%" height="290" align="left">
