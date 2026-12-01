@@ -4,3 +4,9 @@
 </a>
 <img src="data:null;," width="100%" height="0" align="left" alt="">
 <img src="./assets/main-dark.svg" alt="I'm famsz. Freelancer &amp; builder, learning to code." width="100%" height="290" align="left">
+
+## 💖 Donation
+
+Support its maker:
+
+- [Saweria](https://saweria.co/zfamsz)
